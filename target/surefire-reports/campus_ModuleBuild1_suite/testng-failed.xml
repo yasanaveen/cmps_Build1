@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [campus_ModuleBuild1_suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="Utills.ExtentReportManager"/>
+  </listeners>
+  <test thread-count="5" name="campus_module_build1(failed)" verbose="0">
+    <classes>
+      <class name="cmpsmodulebuild1.testclass.TC0002CampusModuleDailyEleclogtestClass">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="CampusModuleTest"/>
+        </methods>
+      </class> <!-- cmpsmodulebuild1.testclass.TC0002CampusModuleDailyEleclogtestClass -->
+    </classes>
+  </test> <!-- campus_module_build1(failed) -->
+</suite> <!-- Failed suite [campus_ModuleBuild1_suite] -->

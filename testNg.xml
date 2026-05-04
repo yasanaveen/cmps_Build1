@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd">
+<suite name="campus_ModuleBuild1_suite">
+
+    <listeners>
+        <listener class-name="Utills.ExtentReportManager"/>
+    </listeners>
+
+
+    <test name="campus_module_build1">
+        <classes>
+            <class name="cmpsmodulebuild1.testclass.TC0001LoginPageTest"/>
+            <class name="cmpsmodulebuild1.testclass.TC0002CampusModuleDailyEleclogtestClass"/>
+            <class name="cmpsmodulebuild1.testclass.TC0003CmpsMaintaFireDrillTestClass"/>
+            <class name="cmpsmodulebuild1.testclass.TC0004CleaningTestclass"/>
+            <class name="cmpsmodulebuild1.testclass.TC0005GeneratorCheckTestclass"/>
+            <class name="cmpsmodulebuild1.testclass.TC0006GeneratorDailyLogTestclass"/>
+            <class name="cmpsmodulebuild1.testclass.TC0007GeneratorFillingLogTestClass"/>
+            <class name="cmpsmodulebuild1.testclass.TC0008GenDiesealLogTestClass"/>
+        </classes>
+    </test>
+
+</suite>

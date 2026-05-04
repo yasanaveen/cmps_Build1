@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="7" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-04T13:04:55 IST" name="campus_ModuleBuild1_suite" finished-at="2026-05-04T13:06:06 IST" duration-ms="71299">
+    <groups>
+    </groups>
+    <test started-at="2026-05-04T13:04:55 IST" name="campus_module_build1" finished-at="2026-05-04T13:06:06 IST" duration-ms="71299">
+      <class name="cmpsmodulebuild1.testclass.TC0008GenDiesealLogTestClass">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:cmpsmodulebuild1.testclass.TC0008GenDiesealLogTestClass@2f9f7dcf]" started-at="2026-05-04T13:05:59 IST" name="setUp" finished-at="2026-05-04T13:06:02 IST" duration-ms="2525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="GeneratorDieselLogTest()[pri:0, instance:cmpsmodulebuild1.testclass.TC0008GenDiesealLogTestClass@2f9f7dcf]" started-at="2026-05-04T13:06:02 IST" name="GeneratorDieselLogTest" finished-at="2026-05-04T13:06:06 IST" duration-ms="4728" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GeneratorDieselLogTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:cmpsmodulebuild1.testclass.TC0008GenDiesealLogTestClass@2f9f7dcf]" started-at="2026-05-04T13:06:06 IST" name="tearDown" finished-at="2026-05-04T13:06:06 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- cmpsmodulebuild1.testclass.TC0008GenDiesealLogTestClass -->
+      <class name="cmpsmodulebuild1.testclass.TC0006GeneratorDailyLogTestclass">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:cmpsmodulebuild1.testclass.TC0006GeneratorDailyLogTestclass@72967906]" started-at="2026-05-04T13:05:49 IST" name="setUp" finished-at="2026-05-04T13:05:51 IST" duration-ms="2811" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="GeneratorLogTest()[pri:0, instance:cmpsmodulebuild1.testclass.TC0006GeneratorDailyLogTestclass@72967906]" started-at="2026-05-04T13:05:51 IST" name="GeneratorLogTest" finished-at="2026-05-04T13:05:54 IST" duration-ms="2143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GeneratorLogTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:cmpsmodulebuild1.testclass.TC0006GeneratorDailyLogTestclass@72967906]" started-at="2026-05-04T13:05:54 IST" name="tearDown" finished-at="2026-05-04T13:05:54 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- cmpsmodulebuild1.testclass.TC0006GeneratorDailyLogTestclass -->
+      <class name="cmpsmodulebuild1.testclass.TC0002CampusModuleDailyEleclogtestClass">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:cmpsmodulebuild1.testclass.TC0002CampusModuleDailyEleclogtestClass@59662a0b]" started-at="2026-05-04T13:05:02 IST" name="setUp" finished-at="2026-05-04T13:05:04 IST" duration-ms="2457" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="CampusModuleTest()[pri:0, instance:cmpsmodulebuild1.testclass.TC0002CampusModuleDailyEleclogtestClass@59662a0b]" started-at="2026-05-04T13:05:04 IST" name="CampusModuleTest" finished-at="2026-05-04T13:05:29 IST" duration-ms="24410" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //*[@title='Edit']' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: Proxy element for: DefaultElementLocator 'By.xpath: //*[@title='Edit']' (tried for 15 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at Utills.WaitUtill.waitForClickable(WaitUtill.java:27)
+at cmpsmodulebuild1.pageObjects.CampusModuleDailyElectricityLog.clickOnEditBtn(CampusModuleDailyElectricityLog.java:50)
+at cmpsmodulebuild1.testclass.TC0002CampusModuleDailyEleclogtestClass.CampusModuleTest(TC0002CampusModuleDailyEleclogtestClass.java:28)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@title='Edit']"}
+  (Session info: chrome=147.0.7727.138)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0e41a44a6ec03a899ef74fb2777d9fb6, findElement {value=//*[@title='Edit'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\ADMINI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62271}, goog:processID: 28876, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62271/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0e41a44a6ec03a899ef74fb2777d9fb6
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy27.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:308)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:294)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:291)
+at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:662)
+at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:658)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+... 33 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CampusModuleTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:cmpsmodulebuild1.testclass.TC0002CampusModuleDailyEleclogtestClass@59662a0b]" started-at="2026-05-04T13:05:29 IST" name="tearDown" finished-at="2026-05-04T13:05:29 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- cmpsmodulebuild1.testclass.TC0002CampusModuleDailyEleclogtestClass -->
+      <class name="cmpsmodulebuild1.testclass.TC0007GeneratorFillingLogTestClass">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:cmpsmodulebuild1.testclass.TC0007GeneratorFillingLogTestClass@5b8dfcc1]" started-at="2026-05-04T13:05:54 IST" name="setUp" finished-at="2026-05-04T13:05:56 IST" duration-ms="2820" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="GeneratorFillingLogTest()[pri:0, instance:cmpsmodulebuild1.testclass.TC0007GeneratorFillingLogTestClass@5b8dfcc1]" started-at="2026-05-04T13:05:56 IST" name="GeneratorFillingLogTest" finished-at="2026-05-04T13:05:59 IST" duration-ms="2728" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GeneratorFillingLogTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:cmpsmodulebuild1.testclass.TC0007GeneratorFillingLogTestClass@5b8dfcc1]" started-at="2026-05-04T13:05:59 IST" name="tearDown" finished-at="2026-05-04T13:05:59 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- cmpsmodulebuild1.testclass.TC0007GeneratorFillingLogTestClass -->
+      <class name="cmpsmodulebuild1.testclass.TC0004CleaningTestclass">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:cmpsmodulebuild1.testclass.TC0004CleaningTestclass@67c27493]" started-at="2026-05-04T13:05:34 IST" name="setUp" finished-at="2026-05-04T13:05:36 IST" duration-ms="2528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="CleaningTest()[pri:0, instance:cmpsmodulebuild1.testclass.TC0004CleaningTestclass@67c27493]" started-at="2026-05-04T13:05:36 IST" name="CleaningTest" finished-at="2026-05-04T13:05:41 IST" duration-ms="4482" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CleaningTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:cmpsmodulebuild1.testclass.TC0004CleaningTestclass@67c27493]" started-at="2026-05-04T13:05:41 IST" name="tearDown" finished-at="2026-05-04T13:05:41 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- cmpsmodulebuild1.testclass.TC0004CleaningTestclass -->
+      <class name="cmpsmodulebuild1.testclass.TC0001LoginPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:cmpsmodulebuild1.testclass.TC0001LoginPageTest@223191a6]" started-at="2026-05-04T13:04:55 IST" name="setUp" finished-at="2026-05-04T13:05:01 IST" duration-ms="5271" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="LoginPageTest()[pri:0, instance:cmpsmodulebuild1.testclass.TC0001LoginPageTest@223191a6]" started-at="2026-05-04T13:05:01 IST" name="LoginPageTest" finished-at="2026-05-04T13:05:02 IST" duration-ms="1084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginPageTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:cmpsmodulebuild1.testclass.TC0001LoginPageTest@223191a6]" started-at="2026-05-04T13:05:02 IST" name="tearDown" finished-at="2026-05-04T13:05:02 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- cmpsmodulebuild1.testclass.TC0001LoginPageTest -->
+      <class name="cmpsmodulebuild1.testclass.TC0005GeneratorCheckTestclass">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:cmpsmodulebuild1.testclass.TC0005GeneratorCheckTestclass@1a482e36]" started-at="2026-05-04T13:05:41 IST" name="setUp" finished-at="2026-05-04T13:05:44 IST" duration-ms="3080" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="GeneratorCheckTest()[pri:0, instance:cmpsmodulebuild1.testclass.TC0005GeneratorCheckTestclass@1a482e36]" started-at="2026-05-04T13:05:44 IST" name="GeneratorCheckTest" finished-at="2026-05-04T13:05:49 IST" duration-ms="4776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GeneratorCheckTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:cmpsmodulebuild1.testclass.TC0005GeneratorCheckTestclass@1a482e36]" started-at="2026-05-04T13:05:49 IST" name="tearDown" finished-at="2026-05-04T13:05:49 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- cmpsmodulebuild1.testclass.TC0005GeneratorCheckTestclass -->
+      <class name="cmpsmodulebuild1.testclass.TC0003CmpsMaintaFireDrillTestClass">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:cmpsmodulebuild1.testclass.TC0003CmpsMaintaFireDrillTestClass@77fbd92c]" started-at="2026-05-04T13:05:29 IST" name="setUp" finished-at="2026-05-04T13:05:31 IST" duration-ms="2725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="CampusMaintananceFireDrillTest()[pri:0, instance:cmpsmodulebuild1.testclass.TC0003CmpsMaintaFireDrillTestClass@77fbd92c]" started-at="2026-05-04T13:05:31 IST" name="CampusMaintananceFireDrillTest" finished-at="2026-05-04T13:05:34 IST" duration-ms="2282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CampusMaintananceFireDrillTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:cmpsmodulebuild1.testclass.TC0003CmpsMaintaFireDrillTestClass@77fbd92c]" started-at="2026-05-04T13:05:34 IST" name="tearDown" finished-at="2026-05-04T13:05:34 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- cmpsmodulebuild1.testclass.TC0003CmpsMaintaFireDrillTestClass -->
+    </test> <!-- campus_module_build1 -->
+  </suite> <!-- campus_ModuleBuild1_suite -->
+</testng-results>

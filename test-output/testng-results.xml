@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-04T12:48:13 IST" name="Default suite" finished-at="2026-05-04T12:48:22 IST" duration-ms="9324">
+    <groups>
+    </groups>
+    <test started-at="2026-05-04T12:48:13 IST" name="Default test" finished-at="2026-05-04T12:48:22 IST" duration-ms="9324">
+      <class name="cmpsmodulebuild1.testclass.TC0008GenDiesealLogTestClass">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:cmpsmodulebuild1.testclass.TC0008GenDiesealLogTestClass@4d1c00d0]" started-at="2026-05-04T12:48:13 IST" name="setUp" finished-at="2026-05-04T12:48:17 IST" duration-ms="4110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="GeneratorDieselLogTest()[pri:0, instance:cmpsmodulebuild1.testclass.TC0008GenDiesealLogTestClass@4d1c00d0]" started-at="2026-05-04T12:48:17 IST" name="GeneratorDieselLogTest" finished-at="2026-05-04T12:48:22 IST" duration-ms="5114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GeneratorDieselLogTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:cmpsmodulebuild1.testclass.TC0008GenDiesealLogTestClass@4d1c00d0]" started-at="2026-05-04T12:48:22 IST" name="tearDown" finished-at="2026-05-04T12:48:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- cmpsmodulebuild1.testclass.TC0008GenDiesealLogTestClass -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
